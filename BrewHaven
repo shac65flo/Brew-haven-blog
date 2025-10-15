@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewHaven: More Than Coffee</title>
+    <style>
+        /* Reset and base styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f0ec;
+            color: #333;
+        }
+        a {
+            color: #d35400;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h1, h2, h3 {
+            color: #6b4226;
+        }
+
+        /* Header */
+        header {
+            background: #ffcc99;
+            color: #6b4226;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+
+        /* Sections */
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #fff8f0;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        section img {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 12px;
+        }
+        blockquote {
+            background-color: #ffe6cc;
+            padding: 15px 25px;
+            border-left: 6px solid #ff9900;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+
+        /* Buttons */
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #d35400;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+        .button:hover {
+            background-color: #e67e22;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #ffcc99;
+            border-top: 3px solid #6b4226;
+        }
+        footer ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        footer li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Lead Paragraph -->
+    <header>
+        <h1>BrewHaven: More Than Coffee. Your Daily Escape.</h1>
+        <p>Step into BrewHaven, where every cup of coffee is a comforting retreat from the hustle of daily life. Artisanal blends crafted for your perfect moment of calm.</p>
+        <a href="#contact" class="button">Contact Us</a>
+    </header>
+
+    <!-- Relevant Image -->
+    <section>
+        <h2>Our Atmosphere</h2>
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="BrewHaven coffee cup with pastries in cozy coffee shop">
+        <p>Relax in our cozy coffee shop, featuring natural wood décor, soft lighting, and comfortable seating. Enjoy our signature cappuccino and freshly baked pastries as you recharge or socialize with friends. BrewHaven is your retreat from the everyday hustle.</p>
+    </section>
+
+    <!-- Personal Experience -->
+    <section>
+        <h2>About the Founder</h2>
+        <p>I am Florence Nthakomwa, founder of BrewHaven, committed to crafting memorable coffee experiences. I oversee sourcing local ingredients, barista training, and ensuring every cup meets our high standards.</p>
+        <blockquote>
+            <p>"I visited BrewHaven last week and was blown away by the cozy atmosphere and the perfect cappuccino. The baristas remembered my name, and the coffee was rich and smooth — exactly what I needed to recharge during a busy day!" – Mary Chirwa, Customer</p>
+        </blockquote>
+    </section>
+
+    <!-- Main Body -->
+    <section>
+        <h2>Our Coffee Experience</h2>
+        <p>BrewHaven offers handcrafted espresso drinks, specialty lattes, and freshly brewed single-origin coffees from sustainable East African farms. Every batch is roasted locally to bring out the full flavor. We also provide pastries, sandwiches, and vegan options to complement your drink.</p>
+        <p>Relax with free Wi-Fi, soft seating, and calming décor—perfect for reading, working, or meeting friends. Every detail is chosen to ensure a memorable coffee experience.</p>
+        <h3 id="contact">Contact Us</h3>
+        <ul>
+            <li>Mobile: 0999930538</li>
+            <li>Email: <a href="mailto:wayoba2013@gmail.com">wayoba2013@gmail.com</a></li>
+            <li>Location: Karonga, Malawi</li>
+        </ul>
+    </section>
+
+    <!-- Discussion Question -->
+    <section>
+        <h2>Join the Conversation</h2>
+        <p><strong>“Which BrewHaven specialty drink should we introduce next, and what flavors do you think would perfectly complement your daily coffee escape?”</strong></p>
+        <a href="#contact" class="button">Share Your Idea</a>
+    </section>
+
+    <!-- Footer / References -->
+    <footer>
+        <h2>References</h2>
+        <ul>
+            <li>Hyatt, M. (2012). <em>Platform: Get noticed in a noisy world: A step-by-step guide for anyone with something to say or sell</em>. Thomas Nelson.</li>
+            <li>Full Focus. (n.d.). <em>Rebrand: Platform for entrepreneurs</em>. Retrieved October 15, 2025, from <a href="https://fullfocus.co/rebrand/">https://fullfocus.co/rebrand/</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
